@@ -14,6 +14,7 @@ main{max-width:540px;margin:auto}.brand{display:flex;align-items:center;gap:12px
 @media(max-width:370px){.actions{grid-template-columns:1fr 1fr}.actions #clearBtn{grid-column:span 2}.tag{display:none}.card{padding:15px}}
 </style>
 </head><body><main>
+  <link rel="apple-touch-icon" href="icon.png">
 <header class="brand"><div class="logo">▶</div><div><h1>ClipVault</h1><p>PERSONAL VIDEO TOOL</p></div><span class="tag">BETA · v1.1</span></header>
 <section class="card"><h2 class="heading"><span class="icon">↗</span>動画リンク</h2><input id="url" class="field" type="url" placeholder="動画URLまたはMP4リンク" autocomplete="off" autocapitalize="off" spellcheck="false"><div class="actions"><button id="pasteBtn" class="btn secondary" type="button">▣ 貼り付け</button><button id="previewBtn" class="btn primary" type="button">リンクを確認</button><button id="clearBtn" class="btn ghost" type="button">クリア</button></div><p class="status" id="status" aria-live="polite">自分の動画、または保存許可のある直接動画リンクを利用できます。</p></section>
 <section class="card"><h2 class="heading"><span class="icon">▣</span>プレビュー</h2><div class="preview" id="preview"><div class="placeholder"><div class="symbol">▶</div><strong>動画プレビュー</strong><span>リンクを入力して「リンクを確認」を押してください</span></div></div><div class="saveRow hide" id="saveRow"><a id="download" class="btn primary" download="clipvault-video.mp4">↓ 動画を保存</a><button id="openVideo" class="btn secondary" type="button">別タブで開く ↗</button></div></section>
