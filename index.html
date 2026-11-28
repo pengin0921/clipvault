@@ -1,37 +1,38 @@
-
 <!doctype html>
 <html lang="ja">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#09090b">
-
-<!-- iPhone ホーム画面アイコン -->
 <link rel="apple-touch-icon" sizes="180x180" href="https://pengin0921.github.io/clipvault/icon.png?v=2">
-
 <title>ClipVault</title>
 <style>
 :root{color-scheme:dark;--bg:#09090b;--panel:#15151b;--panel2:#101015;--line:#2b2b35;--text:#f6f6f8;--muted:#a0a0ad;--accent:#8a68ff;--accent2:#b8a5ff;--green:#64d6a0;--red:#ff818c}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -8%,#211638 0,#101014 36%,#09090b 68%);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text);min-height:100dvh;padding:22px 15px calc(26px + env(safe-area-inset-bottom))}
 main{max-width:540px;margin:auto}.brand{display:flex;align-items:center;gap:12px;margin:12px 2px 24px}.logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(140deg,#9b7bff,#4d35a8);display:grid;place-items:center;font-size:21px;box-shadow:0 8px 28px #7c5cff40}.brand h1{font-size:21px;letter-spacing:-.3px;margin:0}.brand p{margin:4px 0 0;color:#aaa3bd;font-size:11px;letter-spacing:1.4px}.tag{margin-left:auto;border:1px solid #3a334b;border-radius:999px;color:#c9baff;padding:6px 9px;font-size:10px;letter-spacing:.6px}
-.card{background:linear-gradient(160deg,#19191feF,#131318f2);border:1px solid var(--line);border-radius:22px;padding:18px;margin-bottom:14px;box-shadow:0 14px 40px #0003}.heading{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:700;margin:0 0 13px}.heading .icon{width:28px;height:28px;border-radius:9px;background:#282232;display:grid;place-items:center;color:#c6b7ff;font-size:14px}.field{width:100%;border:1px solid #373741;background:#0b0b0f;border-radius:14px;color:var(--text);padding:15px 14px;font-size:15px;outline:none;transition:.2s}.field:focus{border-color:var(--accent);box-shadow:0 0 0 3px #8a68ff20}.actions{display:grid;grid-template-columns:1fr 1.15fr .78fr;gap:8px;margin-top:11px}.btn{border:0;border-radius:13px;padding:13px 10px;font-weight:700;font-size:13px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;transition:transform .12s,opacity .12s}.btn:active{transform:scale(.98)}.primary{background:linear-gradient(135deg,#916eff,#6848d8);color:white;box-shadow:0 6px 20px #7c5cff30}.secondary{background:#292930;color:#e6e6eb;border:1px solid #373740}.ghost{background:#1a1a20;color:#b8b8c2;border:1px solid #303038}.status{font-size:12px;color:var(--muted);line-height:1.55;margin:12px 2px 0;min-height:19px}.status.ok{color:var(--green)}.status.err{color:var(--red)}
-.preview{border:1px dashed #393943;border-radius:17px;min-height:205px;display:grid;place-items:center;text-align:center;padding:18px;color:var(--muted);overflow:hidden;background:#0c0c10}.placeholder{max-width:260px}.symbol{width:54px;height:54px;border-radius:17px;background:#211d2d;color:#b9a5ff;display:grid;place-items:center;font-size:24px;margin:0 auto 11px}.placeholder strong{color:#ededf1;display:block;font-size:14px;margin-bottom:6px}.placeholder span{font-size:12px;line-height:1.6}.preview video{width:100%;border-radius:12px;max-height:420px;background:#000}.saveRow{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:11px}.saveRow a,.saveRow button{text-decoration:none;text-align:center}.note{font-size:12px;color:#b3b3bf;line-height:1.7;background:#111116;border:1px solid #2b2833;border-radius:15px;padding:13px 14px;margin-top:14px}.note b{color:#d9d0ff}.featurelist{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}.feature{font-size:11px;color:#c2c2cc;background:#111116;border:1px solid #292932;border-radius:12px;padding:10px}.feature i{font-style:normal;color:#b7a3ff;margin-right:6px}.foot{text-align:center;color:#71717d;font-size:11px;margin:22px 8px 5px}.hide{display:none!important}
+.card{background:linear-gradient(160deg,#19191feF,#131318f2);border:1px solid var(--line);border-radius:22px;padding:18px;margin-bottom:14px;box-shadow:0 14px 40px #0003}.heading{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:700;margin:0 0 13px}.heading .icon{width:28px;height:28px;border-radius:9px;background:#282232;display:grid;place-items:center;color:#c6b7ff;font-size:14px}.field{width:100%;border:1px solid #373741;background:#0b0b0f;border-radius:14px;color:var(--text);padding:15px 14px;font-size:15px;outline:none;transition:.2s}.field:focus{border-color:var(--accent);box-shadow:0 0 0 3px #8a68ff20}.actions{display:grid;grid-template-columns:1fr 1.15fr .78fr;gap:8px;margin-top:11px}.btn{border:0;border-radius:13px;padding:13px 10px;font-weight:700;font-size:13px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;transition:transform .12s,opacity .12s}.btn:active{transform:scale(.98)}.btn:disabled{opacity:.45;cursor:not-allowed}.primary{background:linear-gradient(135deg,#916eff,#6848d8);color:white;box-shadow:0 6px 20px #7c5cff30}.secondary{background:#292930;color:#e6e6eb;border:1px solid #373740}.ghost{background:#1a1a20;color:#b8b8c2;border:1px solid #303038}.status{font-size:12px;color:var(--muted);line-height:1.55;margin:12px 2px 0;min-height:19px}.status.ok{color:var(--green)}.status.err{color:var(--red)}
+.preview{border:1px dashed #393943;border-radius:17px;min-height:205px;display:grid;place-items:center;text-align:center;padding:18px;color:var(--muted);overflow:hidden;background:#0c0c10}.placeholder{max-width:260px}.symbol{width:54px;height:54px;border-radius:17px;background:#211d2d;color:#b9a5ff;display:grid;place-items:center;font-size:24px;margin:0 auto 11px}.placeholder strong{color:#ededf1;display:block;font-size:14px;margin-bottom:6px}.placeholder span{font-size:12px;line-height:1.6}.preview video{width:100%;border-radius:12px;max-height:420px;background:#000}
+.saveRow{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:11px}.saveRow a,.saveRow button{text-decoration:none;text-align:center}
+.quality{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px;justify-content:center}.qbtn{border:1px solid #3a3a48;background:#1a1a22;color:#d0d0db;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:600;cursor:pointer}.qbtn.active{background:linear-gradient(135deg,#916eff,#6848d8);border-color:transparent;color:#fff}
+.note{font-size:12px;color:#b3b3bf;line-height:1.7;background:#111116;border:1px solid #2b2833;border-radius:15px;padding:13px 14px;margin-top:14px}.note b{color:#d9d0ff}
+.featurelist{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}.feature{font-size:11px;color:#c2c2cc;background:#111116;border:1px solid #292932;border-radius:12px;padding:10px}.feature i{font-style:normal;color:#b7a3ff;margin-right:6px}
+.foot{text-align:center;color:#71717d;font-size:11px;margin:22px 8px 5px}.hide{display:none!important}
 @media(max-width:370px){.actions{grid-template-columns:1fr 1fr}.actions #clearBtn{grid-column:span 2}.tag{display:none}.card{padding:15px}}
 </style>
 </head>
 <body>
 <main>
-<header class="brand"><div class="logo">▶</div><div><h1>ClipVault</h1><p>PERSONAL VIDEO TOOL</p></div><span class="tag">BETA · v1.1</span></header>
+<header class="brand"><div class="logo">▶</div><div><h1>ClipVault</h1><p>PERSONAL VIDEO TOOL</p></div><span class="tag">BETA · v1.2</span></header>
 
 <section class="card">
 <h2 class="heading"><span class="icon">↗</span>動画リンク</h2>
-<input id="url" class="field" type="url" placeholder="動画URLまたはMP4リンク" autocomplete="off" autocapitalize="off" spellcheck="false">
+<input id="url" class="field" type="url" placeholder="Xの投稿URL または 直接MP4リンク" autocomplete="off" autocapitalize="off" spellcheck="false">
 <div class="actions">
 <button id="pasteBtn" class="btn secondary" type="button">▣ 貼り付け</button>
 <button id="previewBtn" class="btn primary" type="button">リンクを確認</button>
 <button id="clearBtn" class="btn ghost" type="button">クリア</button>
 </div>
-<p class="status" id="status" aria-live="polite">自分の動画、または保存許可のある直接動画リンクを利用できます。</p>
+<p class="status" id="status" aria-live="polite">Xの投稿URLまたは直接動画リンクを入力してください。</p>
 </section>
 
 <section class="card">
@@ -39,6 +40,7 @@ main{max-width:540px;margin:auto}.brand{display:flex;align-items:center;gap:12px
 <div class="preview" id="preview">
 <div class="placeholder"><div class="symbol">▶</div><strong>動画プレビュー</strong><span>リンクを入力して「リンクを確認」を押してください</span></div>
 </div>
+<div class="quality hide" id="qualityRow"></div>
 <div class="saveRow hide" id="saveRow">
 <a id="download" class="btn primary" download="clipvault-video.mp4">↓ 動画を保存</a>
 <button id="openVideo" class="btn secondary" type="button">別タブで開く ↗</button>
@@ -51,30 +53,208 @@ main{max-width:540px;margin:auto}.brand{display:flex;align-items:center;gap:12px
 <div class="feature"><i>01</i> URLを貼り付け</div>
 <div class="feature"><i>02</i> リンクを確認</div>
 <div class="feature"><i>03</i> プレビュー再生</div>
-<div class="feature"><i>04</i> 保存リンクを利用</div>
+<div class="feature"><i>04</i> 画質を選んで保存</div>
 </div>
-<div class="note"><b>対応範囲：</b>直接MP4/WebM/MOVのリンクをプレビュー・保存リンクとして扱います。Xの投稿URLから動画を抽出したり、アクセス制限を回避する機能はありません。保存・再利用前に権利と投稿者の許可を確認してください。</div>
+<div class="note"><b>対応：</b>X（Twitter）の公開投稿URLから動画を抽出します。直接MP4/WebM/MOVリンクもそのまま使えます。非公開投稿や制限のかかった投稿は取得できません。保存・再利用前に権利を確認してください。</div>
 </section>
 
 <p class="foot">ClipVault · Private browser utility</p>
 </main>
 
 <script>
-const urlInput=document.getElementById('url'),statusEl=document.getElementById('status'),preview=document.getElementById('preview'),saveRow=document.getElementById('saveRow'),download=document.getElementById('download');let activeVideoUrl='';
-const setStatus=(msg,type='')=>{statusEl.textContent=msg;statusEl.className='status'+(type?' '+type:'')};
-function resetPreview(){preview.innerHTML='<div class="placeholder"><div class="symbol">▶</div><strong>動画プレビュー</strong><span>リンクを入力して「リンクを確認」を押してください</span></div>';saveRow.classList.add('hide');activeVideoUrl='';}
-function isDirectVideo(u){return /\.(mp4|webm|mov)(?:$|[?#])/i.test(u)}
-function makePlaceholder(symbol,title,desc){preview.innerHTML='';const box=document.createElement('div');box.className='placeholder';const s=document.createElement('div');s.className='symbol';s.textContent=symbol;const b=document.createElement('strong');b.textContent=title;const span=document.createElement('span');span.textContent=desc;box.append(s,b,span);preview.append(box);return box;}
+const urlInput = document.getElementById('url');
+const statusEl = document.getElementById('status');
+const preview = document.getElementById('preview');
+const saveRow = document.getElementById('saveRow');
+const qualityRow = document.getElementById('qualityRow');
+const download = document.getElementById('download');
+const openVideoBtn = document.getElementById('openVideo');
+const previewBtn = document.getElementById('previewBtn');
 
-document.getElementById('pasteBtn').addEventListener('click',async()=>{try{if(!navigator.clipboard?.readText)throw new Error('no clipboard API');const text=(await navigator.clipboard.readText()).trim();if(!text){setStatus('クリップボードが空のようです。入力欄を長押ししてペーストしてな。','err');return}urlInput.value=text;setStatus('クリップボードから貼り付けました。リンクを確認してください。','ok');urlInput.focus()}catch(e){setStatus('自動貼り付けは許可されませんでした。入力欄を長押し→「ペースト」で貼り付けてください。','err');urlInput.focus()}});
+let activeVideoUrl = '';
+let currentVariants = [];
 
-document.getElementById('previewBtn').addEventListener('click',()=>{const raw=urlInput.value.trim();if(!raw){setStatus('URLを入力するか「貼り付け」を使ってください。','err');urlInput.focus();return}let u;try{u=new URL(raw)}catch{setStatus('URLの形式を確認してください。','err');return}if(!/^https?:$/.test(u.protocol)){setStatus('http / https のURLに対応しています。','err');return}
-if(isDirectVideo(u.href)){resetPreview();const v=document.createElement('video');v.src=u.href;v.controls=true;v.playsInline=true;v.preload='metadata';v.onerror=()=>setStatus('動画を読み込めません。リンク、公開設定、配信元の対応を確認してください。','err');preview.append(v);activeVideoUrl=u.href;download.href=u.href;download.download='clipvault-video.'+(u.pathname.split('.').pop().split(/[?#]/)[0]||'mp4');saveRow.classList.remove('hide');document.getElementById('openVideo').onclick=()=>window.open(activeVideoUrl,'_blank','noopener');setStatus('直接動画リンクを認識しました。再生・保存を試せます（配信元の設定により保存できない場合があります）。','ok');}
-else if(/(^|\.)x\.com$|(^|\.)twitter\.com$/i.test(u.hostname)){const box=makePlaceholder('𝕏','Xの投稿リンク','この試作版では投稿から動画抽出は行いません。投稿を開いて確認できます。');const a=document.createElement('a');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Xの投稿を開く ↗';a.className='smalllink';a.style.display='inline-block';a.style.marginTop='12px';box.append(a);saveRow.classList.add('hide');setStatus('X投稿URLを認識しました。投稿ページを開けますが、動画抽出には対応していません。','');}
-else{makePlaceholder('↗','動画ファイルリンクではないようです','直接MP4・WebM・MOVのURLを試してください。');saveRow.classList.add('hide');setStatus('直接動画ファイルのURLか確認してください。','err');}});
+const setStatus = (msg, type = '') => {
+  statusEl.textContent = msg;
+  statusEl.className = 'status' + (type ? ' ' + type : '');
+};
 
-document.getElementById('clearBtn').addEventListener('click',()=>{urlInput.value='';resetPreview();setStatus('入力をクリアしました。保存許可のある動画リンクを利用できます。');urlInput.focus()});
-urlInput.addEventListener('keydown',e=>{if(e.key==='Enter')document.getElementById('previewBtn').click()});
-</script>
-</body>
-</html>
+function resetPreview() {
+  preview.innerHTML = '<div class="placeholder"><div class="symbol">▶</div><strong>動画プレビュー</strong><span>リンクを入力して「リンクを確認」を押してください</span></div>';
+  saveRow.classList.add('hide');
+  qualityRow.classList.add('hide');
+  qualityRow.innerHTML = '';
+  activeVideoUrl = '';
+  currentVariants = [];
+}
+
+function isDirectVideo(u) {
+  return /\.(mp4|webm|mov)(?:$|[?#])/i.test(u);
+}
+
+function extractTweetId(url) {
+  try {
+    const u = new URL(url);
+    const m = u.pathname.match(/\/status(?:es)?\/(\d+)/);
+    return m ? m[1] : null;
+  } catch {
+    return null;
+  }
+}
+
+function isXUrl(hostname) {
+  return /(^|\.)x\.com$|(^|\.)twitter\.com$/i.test(hostname);
+}
+
+function makePlaceholder(symbol, title, desc) {
+  preview.innerHTML = '';
+  const box = document.createElement('div');
+  box.className = 'placeholder';
+  const s = document.createElement('div');
+  s.className = 'symbol';
+  s.textContent = symbol;
+  const b = document.createElement('strong');
+  b.textContent = title;
+  const span = document.createElement('span');
+  span.textContent = desc;
+  box.append(s, b, span);
+  preview.append(box);
+  return box;
+}
+
+function showVideo(url, filename = 'clipvault-video.mp4') {
+  preview.innerHTML = '';
+  const v = document.createElement('video');
+  v.src = url;
+  v.controls = true;
+  v.playsInline = true;
+  v.preload = 'metadata';
+  v.onerror = () => setStatus('動画を読み込めませんでした。リンクや公開設定を確認してください。', 'err');
+  preview.append(v);
+
+  activeVideoUrl = url;
+  download.href = url;
+  download.download = filename;
+  download.removeAttribute('target');
+  openVideoBtn.onclick = () => window.open(url, '_blank', 'noopener');
+  saveRow.classList.remove('hide');
+}
+
+function renderQualities(variants) {
+  qualityRow.innerHTML = '';
+  if (!variants || variants.length <= 1) {
+    qualityRow.classList.add('hide');
+    return;
+  }
+  qualityRow.classList.remove('hide');
+
+  // sort highest bitrate first
+  const sorted = [...variants].sort((a, b) => (b.bitrate || 0) - (a.bitrate || 0));
+
+  sorted.forEach((item, idx) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'qbtn' + (idx === 0 ? ' active' : '');
+    const label = item.label || (item.height ? item.height + 'p' : (item.bitrate ? Math.round(item.bitrate / 1000) + 'k' : '画質'));
+    btn.textContent = label;
+    btn.onclick = () => {
+      qualityRow.querySelectorAll('.qbtn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      showVideo(item.url, `clipvault-${label}.mp4`);
+      setStatus(`画質を ${label} に切り替えました。`, 'ok');
+    };
+    qualityRow.append(btn);
+  });
+}
+
+async function handleXUrl(rawUrl) {
+  const id = extractTweetId(rawUrl);
+  if (!id) {
+    setStatus('投稿IDを取得できませんでした。正しいXの投稿URLか確認してください。', 'err');
+    return;
+  }
+
+  setStatus('Xの投稿を取得中…');
+  previewBtn.disabled = true;
+
+  try {
+    const res = await fetch(`https://api.fxtwitter.com/status/${id}`, {
+      headers: { 'Accept': 'application/json' }
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+
+    if (data.code && data.code !== 200) {
+      throw new Error(data.message || '投稿を取得できませんでした');
+    }
+
+    const tweet = data.tweet || data.status || {};
+    const media = tweet.media || {};
+    const all = media.all || media.videos || [];
+
+    // collect video items
+    const videos = all.filter(m => m.type === 'video' || m.type === 'gif' || (m.format && m.format.includes('video')));
+
+    if (!videos.length) {
+      makePlaceholder('𝕏', '動画が見つかりません', 'この投稿には動画が含まれていないか、取得できませんでした。');
+      saveRow.classList.add('hide');
+      setStatus('動画メディアが見つかりませんでした。', 'err');
+      return;
+    }
+
+    // build variants from the first (or all) video
+    let variants = [];
+    const primary = videos[0];
+
+    if (primary.variants && primary.variants.length) {
+      variants = primary.variants
+        .filter(v => v.content_type === 'video/mp4' || (v.url && v.url.includes('.mp4')))
+        .map(v => {
+          const hMatch = (v.url || '').match(/\/(\d+)x(\d+)\//);
+          const height = hMatch ? Math.min(+hMatch[1], +hMatch[2]) : null;
+          return {
+            url: v.url,
+            bitrate: v.bitrate || 0,
+            height,
+            label: height ? height + 'p' : (v.bitrate ? Math.round(v.bitrate / 1000) + 'kbps' : 'MP4')
+          };
+        });
+    } else if (primary.formats) {
+      variants = primary.formats
+        .filter(f => f.container === 'mp4' || (f.url && f.url.includes('.mp4')))
+        .map(f => {
+          const hMatch = (f.url || '').match(/\/(\d+)x(\d+)\//);
+          const height = hMatch ? Math.min(+hMatch[1], +hMatch[2]) : null;
+          return {
+            url: f.url,
+            bitrate: f.bitrate || 0,
+            height,
+            label: height ? height + 'p' : (f.bitrate ? Math.round(f.bitrate / 1000) + 'kbps' : 'MP4')
+          };
+        });
+    }
+
+    // fallback to the main url
+    if (!variants.length && primary.url) {
+      variants = [{ url: primary.url, bitrate: 0, label: 'Original' }];
+    }
+
+    if (!variants.length) {
+      setStatus('MP4形式の動画が見つかりませんでした。', 'err');
+      return;
+    }
+
+    // sort highest first
+    variants.sort((a, b) => (b.bitrate || 0) - (a.bitrate || 0));
+    currentVariants = variants;
+
+    const best = variants[0];
+    showVideo(best.url, `x-${id}-${best.label || 'video'}.mp4`);
+    renderQualities(variants);
+
+    const author = tweet.author?.screen_name || tweet.author?.name || '';
+    setStatus(`取得成功${author ? ' (@' + author + ')' : ''} · ${variants.length}画質`, 'ok');
+  } catch (e) {
+    console.error(e);
+    makePlaceholder('⚠', '取得に失敗しました', '投稿が非公開か、一時的に取得できない状態の可能性があります。');
+    saveRow.classList
